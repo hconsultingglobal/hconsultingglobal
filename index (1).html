@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Human Consulting | Coming Soon</title>
+  <meta name="description" content="The Human Consulting website is under construction. Please check back soon.">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: #14302d;
+      background: radial-gradient(ellipse at top, #e2f3ec, #f7faf8 72%);
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      display: grid;
+      min-height: 100vh;
+      min-height: 100svh;
+      place-items: center;
+      padding: clamp(1rem, 5vw, 3rem);
+    }
+
+    .notice {
+      width: min(100%, 39rem);
+      padding: clamp(2rem, 8vw, 4.5rem) clamp(1rem, 5vw, 3rem);
+      border: 1px solid #cadfd5;
+      border-radius: 1.5rem;
+      background: #fff;
+      box-shadow: 0 18px 65px #14302d12;
+      text-align: center;
+    }
+
+    .brand {
+      margin: 0;
+      color: #225e50;
+      font-size: .875rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .notice::before {
+      content: "";
+      display: block;
+      width: 2.5rem;
+      height: .2rem;
+      margin: 0 auto 1.5rem;
+      border-radius: 1rem;
+      background: #b98058;
+    }
+
+    h1 {
+      margin: 1rem 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 7vw, 4rem);
+      font-weight: 500;
+      line-height: 1.05;
+      text-wrap: balance;
+    }
+
+    .message {
+      margin: 0 auto;
+      max-width: 38ch;
+      color: #415650;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="notice" aria-labelledby="notice-title">
+      <p class="brand">Human Consulting</p>
+      <h1 id="notice-title">Our website is<br>coming soon</h1>
+      <p class="message">We’re building a space for organizations that put people first. Please check back soon.</p>
+    </section>
+  </main>
+</body>
+</html>
