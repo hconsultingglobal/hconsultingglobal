@@ -1,81 +1,67 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Human Consulting | Coming Soon</title>
-  <meta name="description" content="The Human Consulting website is under construction. Please check back soon.">
-  <style>
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      color: #14302d;
-      background: radial-gradient(ellipse at top, #e2f3ec, #f7faf8 72%);
-      font-family: system-ui, sans-serif;
-    }
-
-    main {
-      display: grid;
-      min-height: 100vh;
-      min-height: 100svh;
-      place-items: center;
-      padding: clamp(1rem, 5vw, 3rem);
-    }
-
-    .notice {
-      width: min(100%, 39rem);
-      padding: clamp(2rem, 8vw, 4.5rem) clamp(1rem, 5vw, 3rem);
-      border: 1px solid #cadfd5;
-      border-radius: 1.5rem;
-      background: #fff;
-      box-shadow: 0 18px 65px #14302d12;
-      text-align: center;
-    }
-
-    .brand {
-      margin: 0;
-      color: #225e50;
-      font-size: .875rem;
-      font-weight: 700;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-    }
-
-    .notice::before {
-      content: "";
-      display: block;
-      width: 2.5rem;
-      height: .2rem;
-      margin: 0 auto 1.5rem;
-      border-radius: 1rem;
-      background: #b98058;
-    }
-
-    h1 {
-      margin: 1rem 0;
-      font-family: Georgia, serif;
-      font-size: clamp(2rem, 7vw, 4rem);
-      font-weight: 500;
-      line-height: 1.05;
-      text-wrap: balance;
-    }
-
-    .message {
-      margin: 0 auto;
-      max-width: 38ch;
-      color: #415650;
-      line-height: 1.6;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0a0907">
+<meta name="description" content="H-CON Business Support Services is a Philippines-based recruitment, offshore staffing, HR outsourcing and business operations support partner. Our website is coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="H-CON Business Support Services | Coming Soon">
+<meta property="og:description" content="Human Expertise. Smarter Solutions. Recruitment, offshore staffing, HR outsourcing and business operations support.">
+<title>H-CON Business Support Services | Coming Soon</title>
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+<script src="analytics.js"></script>
 </head>
 <body>
-  <main>
-    <section class="notice" aria-labelledby="notice-title">
-      <p class="brand">Human Consulting</p>
-      <h1 id="notice-title">Our website is<br>coming soon</h1>
-      <p class="message">We’re building a space for organizations that put people first. Please check back soon.</p>
-    </section>
+<section class="stage" id="stage">
+  <canvas id="shader" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="H-CON Business Support Services home"><img src="assets/hcon-logo.png" width="240" height="96" alt="H Consulting Business Services"></a>
+    <nav aria-label="Site navigation"><a class="nav-link" href="ai-site-info/index.html" data-track="ai_site_info_click">AI &amp; Site Info <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="copy" class="hero">
+    <div class="hero-heading">
+      <h1>Coming<br><em>soon.</em></h1>
+      <div class="socials" aria-label="Contact and social links">
+        <a class="social-icon" href="https://www.linkedin.com/company/h-con-business-services/about/" aria-label="H-CON on LinkedIn (opens new tab)" title="LinkedIn" target="_blank" rel="noopener noreferrer" data-track="linkedin_click"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M7 10v7m0-10.2v.2M11 17v-7m0 3.1c0-1.7 1.3-3.1 3-3.1 1.8 0 3 1.3 3 3v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="social-icon" href="tel:+639272479557" aria-label="Call H-CON at +63 927 247 9557" title="Call +63 927 247 9557" data-track="phone_click"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5.1 18.7 3 21l3.5-.9a9 9 0 1 0-1.4-1.4Z" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/><path d="M8.1 7.7c-.5-.1-1.1.7-1.1 1.5 0 3.1 4.9 7.5 7.7 7.5.9 0 1.6-.7 1.6-1.6 0-.3-.1-.4-.4-.6l-2.1-1c-.3-.1-.5 0-.7.2l-.7.9c-1.8-.7-3.2-2.1-3.9-3.8l.8-.8c.2-.2.2-.4.1-.7l-.9-2c-.1-.4-.2-.6-.4-.6Z" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+    <p class="tagline">Human Expertise.<br class="mobile-break"> Smarter Solutions.</p>
+    <p class="desc">Recruitment, offshore staffing, HR outsourcing, and business operations support.</p>
+    <button class="primary" type="button" data-contact>Quick Contact <span aria-hidden="true">↗</span></button>
   </main>
+  <footer class="footer">
+    <div class="footer-left">
+      <p>© <span data-year>2026</span> H-CON Business Support Services</p>
+    </div>
+    <div class="motion-controls"><span class="sr-only" id="engine" role="status">Initializing animation</span><span class="sr-only" id="hint">Background reacts to pointer movement.</span><button id="pause" class="motion" type="button" aria-pressed="false">Pause motion</button></div>
+  </footer>
+</section>
+<dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+  <div class="dialog-content">
+    <div class="dialog-head"><div><h2 id="contact-title">Let's connect</h2><p>Tell us how H-CON can support your business.</p></div><button class="close" type="button" data-close aria-label="Close contact form">×</button></div>
+    <form id="contact-form">
+      <label>Full name<input type="text" name="name" autocomplete="name" placeholder="Your name" required maxlength="120"></label>
+      <label>Business email<input type="email" name="email" autocomplete="email" placeholder="you@company.com" required maxlength="180"></label>
+      <label>Company name<input type="text" name="company" autocomplete="organization" placeholder="Your company" required maxlength="160"></label>
+      <label>What support are you looking for?<select name="service" required><option value="" selected disabled>Select a service</option><option>Offshore Staffing</option><option>Recruitment</option><option>HR Outsourcing</option><option>Business Operations Support</option><option>White-Label Partnership</option><option>General Inquiry</option></select></label>
+      <label>Message<textarea name="message" placeholder="Tell us about your business needs..." rows="3" required maxlength="2500"></textarea></label>
+      <button class="primary submit" type="submit">Submit inquiry</button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+    </form>
+    <section class="confirmation" id="confirmation" hidden aria-labelledby="confirmation-title">
+      <span class="confirmation-icon" aria-hidden="true">✓</span>
+      <h3 id="confirmation-title" tabindex="-1"></h3>
+      <p id="confirmation-message"></p>
+      <p class="countdown">A new form will be ready in <strong id="countdown">30</strong> seconds.</p>
+    </section>
+    <p class="phone-fallback">Prefer to call? <a href="tel:+639272479557" data-track="phone_click">+63 927 247 9557</a></p>
+  </div>
+</dialog>
+<script src="contact.js"></script>
+<script src="shader.js"></script>
 </body>
 </html>
